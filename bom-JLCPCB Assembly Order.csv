@@ -1,0 +1,10 @@
+JLCPCB BOM Tool - BOM Matching,,,,,,,,,,,,,,,,
+BOM name：bom-JLCPCB Assembly Order.xlsx,,,Download Time：2026-12-18 00:46:14,,,,"* Our matching results are updated in real-time, but stock and prices may change. 
+If it's been over 24 hours, please re-match before placing your order.",,,,,,,,,
+PCB Assembled Qty：5,,,Est. Total Price：1.1476,,,,,,,,,,,,,
+Your BOM,,,,Matched Parts,,,,,,,Order Information,,,,,
+Designator,Comment,Footprint,JLCPCB Part #,Matches,Part # ,Manufacturer,Footprint,Description,Category,Warning,JLCPCB Part #,Product link,Lib Type,Qty,Source,Total Price ($)
+C1,220nF,0603,,Select by System,CL10B224KA8NNNC,Samsung Electro-Mechanics,0603,220nF 25V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,Multilayer Ceramic Capacitors MLCC - SMD/SMT,,C21120,https://jlcpcb.com/partdetail/21832-CL10B224KA8NNNC/C21120,Basic,2,2 JLCPCB,0.0156
+D1,LED,0805,,Select by Customer,KT-0805Y,Hubei KENTO Elec,0805,-40℃~+85℃ 1.8V~2.4V 120° 175mcd 40mW 584nm~594nm 596nm Discrete Diode Water Clear Yellow 0805 LED Indication - Discrete ROHS,LED Indication - Discrete,,C2296,https://jlcpcb.com/partdetail/Hubei_KENTOElec-KT0805Y/C2296,Basic,2,2 JLCPCB,0.0296
+R1,47,0603,,Unconfirmed,0603WAF470JT5E,UNI-ROYAL(Uniroyal Elec),0603,-55℃~+155℃ 100mW 47Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,Chip Resistor - Surface Mount,1.The comment (0603WAF470JT5E) of this part does not match the one (47) provided in your BOM. Please confirm;,C23182,https://jlcpcb.com/partdetail/23909-0603WAF470JT5E/C23182,Basic,2,2 JLCPCB,0.003
+U1,NT3H2111W0FHKH,XQFN-8_L1.6-W1.6-P0.50-BL_NT3H2111W0FHKH,,Select by System,NT3H2111W0FHKH,NXP Semicon,XQFN-8(1.6x1.6),"106Kbit/s 13.56MHz 3.3V Data verification、Energy harvesting、Built-in non-volatile memory I2C ISO 14443A,NFC XQFN-8(1.6x1.6) RFID ICs ROHS",RFID ICs,,C710403,https://jlcpcb.com/partdetail/NXPSemicon-NT3H2111W0FHKH/C710403,Extended,2,2 JLCPCB,1.0994
